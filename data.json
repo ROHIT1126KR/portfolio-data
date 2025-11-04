@@ -1,0 +1,59 @@
+{
+  "personalInfo": {
+    "name": "Rohit Kumar",
+    "tagline": "Aspiring Full Stack Developer | AI & Cloud Enthusiast",
+    "email": "rksk55rohit@gmail.com",
+    "phone": "+91 8434273707",
+    "location": "Bhilai, India",
+    "linkedin": "https://linkedin.com/in/rohitkumar",
+    "github": "https://github.com/rohitkumar"
+  },
+
+  "about": "I am a passionate Computer Science student pursuing B.Tech in Computer Science and Engineering from Rungta College of Engineering & Technology, Bhilai. My focus is on building scalable full-stack applications and exploring artificial intelligence. I am currently seeking internship opportunities to apply and grow my skills.",
+
+  "skills": [
+    "Python",
+    "Java",
+    "C++",
+    "C",
+    "SQL",
+    "Power BI",
+    "MySQL",
+    "Excel",
+    "PowerPoint",
+    "Jupyter Notebook",
+    "VS Code",
+    "Data Structures",
+    "Operating Systems",
+    "OOPs",
+    "DBMS"
+  ],
+
+  "projects": [
+    {
+      "title": "Real-Time Emotion Detection System",
+      "date": "April 2025",
+      "desc": "Built a GUI-based system using DeepFace, OpenCV, and Tkinter for real-time emotion detection with CSV logging and text-to-speech feedback."
+    },
+    {
+      "title": "EduBridge — Course & Domain Platform",
+      "date": "October 2024",
+      "desc": "Full-stack platform using React, Spring Boot, and MySQL with user authentication, admin dashboards, and dynamic course management."
+    }
+  ],
+
+  "certificates": [
+    {
+      "title": "Full Stack Developer Certificate",
+      "link": "#"
+    },
+    {
+      "title": "HackerRank SQL Certificates (Basic, Intermediate, Advanced)",
+      "link": "#"
+    }
+  ],
+
+  "resume": {
+    "url": "https://<your-storage-account>.blob.core.windows.net/resumes/rohit_resume.pdf"
+  }
+}
